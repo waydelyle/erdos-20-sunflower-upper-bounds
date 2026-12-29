@@ -1,0 +1,19 @@
+{
+  "title": "Improved Upper Bounds on 3-Uniform Sunflower-Free Families for 5, 6, and 7 Petals (Erdos Problem #20)",
+  "upload_type": "dataset",
+  "description": "Improved upper bounds M(5) <= 134, M(6) <= 237, and M(7) <= 416 (forcing thresholds f(3,5) <= 135, f(3,6) <= 238, f(3,7) <= 417) for 3-uniform sunflower-free hypergraphs, with full proof, Lean 4.36.0 arithmetic/profile certificates, independent Lean 4 verification of Cetin's 266-triple 7-petal lower bound, and adversarial graph-lemma fuzzing suite.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "sunflower conjecture",
+    "Erdos problem 20",
+    "3-uniform hypergraphs",
+    "extremal combinatorics",
+    "Lean 4"
+  ]
+}
